@@ -22,3 +22,9 @@ bash <(wget --no-check-certificate -qO- 'https://raw.githubusercontent.com/so1-1
 - `-p <你的密码>`：设置 root 密码
 
 注意：此脚本 Ubuntu 版本映射最高只到 20.04，要装 24.04 请用上面的 reinstall.sh。
+
+## 全自控版说明
+
+`reinstall/` 目录里放着 reinstall.sh 运行时要拉的全部配套文件（trans.sh、ttys.sh、fix-eth-name、debian.cfg 等，共 34 个），都是上游原版。上游是 GPL-3.0，LICENSE 一并放在 `reinstall/` 里。
+
+reinstall.sh 与 reinstall.bat 里的配套文件地址已改成本仓（`https://raw.githubusercontent.com/so1-19/C4851/main/reinstall`），不再从上游拉。系统镜像仍走各发行版官方源。
